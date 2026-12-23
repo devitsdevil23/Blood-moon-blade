@@ -1,0 +1,6 @@
+{
+  "name": "Blood Moon Blade",
+  "description": "Mobile-first 3D anime hack-and-slash action game powered by raw WebGL2 cel shaders, multi-touch CODM-style combat controls, procedural shamisen and taiko audio, and endless demon waves.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
